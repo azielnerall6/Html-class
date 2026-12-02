@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.6;
+        color: #222;
+      }
+
+      nav {
+        position: sticky;
+        top: 0;
+        background: #111;
+        padding: 14px 20px;
+        display: flex;
+        gap: 24px;
+        justify-content: center;
+        z-index: 10;
+      }
+      nav a {
+        color: #fff;
+        text-decoration: none;
+        font-weight: bold;
+      }
+      nav a:hover {
+        color: #ff4d4d;
+      }
+
+      section {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 70px 20px;
+      }
+      h1,
+      h2 {
+        margin-bottom: 20px;
+      }
+
+      #home {
+        text-align: center;
+        padding-top: 100px;
+        padding-bottom: 100px;
+      }
+      #home p {
+        color: #555;
+        font-size: 1.1rem;
+      }
+
+      #about img {
+        width: 180px;
+        height: 180px;
+        border-radius: 50%;
+        object-fit: cover;
+        display: block;
+        margin-bottom: 20px;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      th,
+      td {
+        border: 1px solid #ccc;
+        padding: 10px;
+        text-align: left;
+      }
+      th {
+        background: #f2f2f2;
+      }
+
+      #resume a.download {
+        display: inline-block;
+        margin-bottom: 25px;
+        padding: 10px 18px;
+        background: #111;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 6px;
+      }
+      #resume video {
+        width: 100%;
+        max-width: 560px;
+        display: block;
+        margin-top: 10px;
+      }
+      #resume audio {
+        width: 100%;
+        max-width: 560px;
+        display: block;
+        margin-top: 10px;
+      }
+
+      form {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        max-width: 500px;
+      }
+      label {
+        font-weight: bold;
+      }
+      input,
+      textarea {
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font: inherit;
+        width: 100%;
+      }
+      button {
+        padding: 12px;
+        background: #ff4d4d;
+        color: #fff;
+        border: 0;
+        border-radius: 6px;
+        font-size: 1rem;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #e03c3c;
+      }
+
+      footer {
+        background: #111;
+        color: #fff;
+        text-align: center;
+        padding: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Home -->
+    <section id="home">
+      <h1>Hi, I'm Your Name</h1>
+      <p>Web developer building clean, simple websites.</p>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <h2>About Me</h2>
+      <img src="profile.jpg" alt="Portrait photo of Your Name smiling" />
+      <p>
+        I'm a passionate web developer who enjoys turning ideas into functional,
+        good-looking websites. I love learning new technologies, solving
+        problems, and creating experiences that are easy and enjoyable to use.
+      </p>
+    </section>
+
+    <!-- Work -->
+    <section id="work">
+      <h2>My Work</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Project Name</th>
+            <th>Description</th>
+            <th>Link</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Personal Blog</td>
+            <td>A responsive blog built with HTML, CSS and JavaScript.</td>
+            <td>
+              <a href="https://example.com/blog" target="_blank" rel="noopener"
+                >View project</a
+              >
+            </td>
+          </tr>
+          <tr>
+            <td>Task Manager App</td>
+            <td>A to-do list app with add, edit and delete features.</td>
+            <td>
+              <a href="https://example.com/tasks" target="_blank" rel="noopener"
+                >View project</a
+              >
+            </td>
+          </tr>
+          <tr>
+            <td>Weather Dashboard</td>
+            <td>Shows live weather for any city using a public API.</td>
+            <td>
+              <a
+                href="https://example.com/weather"
+                target="_blank"
+                rel="noopener"
+                >View project</a
+              >
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Resume -->
+    <section id="resume">
+      <h2>Resume</h2>
+      <a class="download" href="resume.pdf" download
+        >Download my resume (PDF)</a
+      >
+
+      <h3>Video introduction</h3>
+      <video controls poster="profile.jpg">
+        <source src="intro.mp4" type="video/mp4" />
+        Your browser does not support the video element.
+      </video>
+
+      <h3 style="margin-top: 20px">Audio introduction</h3>
+      <audio controls>
+        <source src="intro.mp3" type="audio/mpeg" />
+        Your browser does not support the audio element.
+      </audio>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form action="#" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2026 Your Name. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
